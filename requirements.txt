@@ -1,0 +1,6 @@
+python-whois
+requests>=2.31.0
+reportlab>=4.0.0
+python-whois>=0.9.3 ; platform_system!="Windows"
+# On Windows, install "whois" fork if needed:
+# pip install whois
